@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ASTRA NUSANTARA">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0" stop-color="#1d3566"/>
+      <stop offset="0.55" stop-color="#0d1b38"/>
+      <stop offset="1" stop-color="#050914"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dfa0"/>
+      <stop offset="0.5" stop-color="#e2ad47"/>
+      <stop offset="1" stop-color="#a5741f"/>
+    </linearGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="3" opacity=".95">
+    <circle cx="256" cy="256" r="168"/>
+    <circle cx="256" cy="256" r="132" stroke="url(#violet)" opacity=".8"/>
+    <circle cx="256" cy="256" r="88" opacity=".7"/>
+  </g>
+  <g fill="url(#gold)">
+    <path d="M256 52l12 32 32-12-12 32 32 12-32 12 12 32-32-12-12 32-12-32-32 12 12-32-32-12 32-12-12-32 32 12z" opacity=".9"/>
+    <circle cx="256" cy="256" r="18"/>
+  </g>
+  <g fill="none" stroke="url(#violet)" stroke-width="2.4" opacity=".85">
+    <path d="M88 256c42-54 96-54 168 0s126 54 168 0"/>
+    <path d="M88 256c42 54 96 54 168 0s126-54 168 0"/>
+    <path d="M256 88c-54 42-54 96 0 168s54 126 0 168"/>
+    <path d="M256 88c54 42 54 96 0 168s-54 126 0 168"/>
+  </g>
+  <g stroke="url(#gold)" stroke-width="2" opacity=".55">
+    <path d="M148 148l216 216M364 148L148 364"/>
+  </g>
+  <text x="256" y="438" text-anchor="middle" font-family="Georgia,serif" font-size="38" letter-spacing="7" fill="#f6dfa0">ASTRA</text>
+</svg>
